@@ -1,0 +1,77 @@
+body{
+    background-color: rgb(255, 255, 255);
+     background:
+    repeating-conic-gradient(
+      from 0deg,
+      #f2f2f2 0deg 6deg,
+      #ffffff 6deg 12deg
+    );
+}
+
+.TEXT{
+    color: white;
+    text-align: center;
+}
+.text{
+    color: black;
+    background-color: rgba(57, 156, 213, 0.247);
+     width: fit-content;
+     padding: 5px;
+}
+.first{
+    color: white;
+    padding: 0px;
+    margin: 0;
+  line-height:0;
+  
+}
+.page{
+    display: flex;
+    height: 100vh;
+    gap: 10px;
+    justify-content: end;
+     position: relative; /* مهم */
+} 
+ 
+.left,
+.right{
+  width: 40%;
+}
+.page::before{
+    content: "";
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 120%;
+    background-color: rgb(27, 36, 69);
+}
+.meal{
+    justify-content: space-between;
+    display: flex;
+    width: 300px;
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    margin: 5px 0;
+    margin-bottom: 25px;
+}
+.name{
+    text-align: left;
+}
+.price{
+    text-align: right;
+    background-color: rgb(0, 0, 0);
+    color: rgb(0, 0, 0);
+}
+.header {
+    height:280px;
+    background-color: #151c67;
+    border-bottom-left-radius: 50% 100%;
+    border-bottom-right-radius: 50% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     position: relative;
+    
+}
